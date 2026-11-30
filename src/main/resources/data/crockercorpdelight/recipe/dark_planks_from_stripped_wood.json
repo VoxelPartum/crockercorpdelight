@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "crockercorpdelight:stripped_dark_wood"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "crockercorpdelight:dark_planks"
+  }
+}

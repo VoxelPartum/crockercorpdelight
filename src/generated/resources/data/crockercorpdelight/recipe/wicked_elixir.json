@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "minestuck:faygo"
+    },
+    {
+      "item": "crockercorpdelight:sopor_elixir"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "crockercorpdelight:wicked_elixir"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minestuck:hope_aspect_trapdoor"
+    },
+    "_": {
+      "item": "minestuck:hope_aspect_slab"
+    }
+  },
+  "pattern": [
+    "___",
+    "# #",
+    "___"
+  ],
+  "result": {
+    "count": 1,
+    "id": "crockercorpdelight:hope_cabinet"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 600,
+  "experience": 2.0,
+  "ingredients": [
+    {
+      "tag": "minestuck:grist_candy"
+    },
+    {
+      "item": "minestuck:cueball"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "crockercorpdelight:continue"
+  }
+}

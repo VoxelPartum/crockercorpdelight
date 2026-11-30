@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "crockercorpdelight:block/dark_planks_slab"
+    },
+    "type=double": {
+      "model": "crockercorpdelight:block/dark_planks"
+    },
+    "type=top": {
+      "model": "crockercorpdelight:block/dark_planks_slab_top"
+    }
+  }
+}

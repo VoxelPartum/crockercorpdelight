@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "DeferredHolder{ResourceKey[minecraft:item / crockercorpdelight:life_cabinet]}": {
+      "conditions": {
+        "items": [
+          {
+            "items": "crockercorpdelight:life_cabinet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crockercorpdelight:life_counter_cabinet"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "DeferredHolder{ResourceKey[minecraft:item / crockercorpdelight:life_cabinet]}"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crockercorpdelight:life_counter_cabinet"
+    ]
+  }
+}

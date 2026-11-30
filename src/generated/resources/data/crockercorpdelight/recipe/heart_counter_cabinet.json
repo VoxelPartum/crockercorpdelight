@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "crockercorpdelight:heart_cabinet"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "crockercorpdelight:heart_counter_cabinet"
+  }
+}

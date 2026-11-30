@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "crockercorpdelight:mind_counter_cabinet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "crockercorpdelight:mind_counter_cabinet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crockercorpdelight:mind_cabinet_from_countertop"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "crockercorpdelight:mind_counter_cabinet"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crockercorpdelight:mind_cabinet_from_countertop"
+    ]
+  }
+}

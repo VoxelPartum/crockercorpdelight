@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "crockercorpdelight:dark_log"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "crockercorpdelight:dark_planks"
+  }
+}

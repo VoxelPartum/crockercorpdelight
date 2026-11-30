@@ -1,0 +1,9 @@
+{
+  "inventory.chess_crunch": {
+    "category": "player",
+    "subtitle": "subtitles.crockercorpdelight.chess_crunch",
+    "sounds": [
+      "crockercorpdelight:inventory/chess_crunch"
+    ]
+  }
+}

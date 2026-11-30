@@ -1,0 +1,12 @@
+{
+  "type": "minestuck:grist_cost",
+  "grist_cost": {
+    "minestuck:chalk": 20,
+    "minestuck:rust": 36,
+    "minestuck:shale": 20,
+    "minestuck:tar": 15
+  },
+  "ingredient": {
+    "item": "crockercorpdelight:dog_mould"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minestuck:breath_aspect_trapdoor"
+    },
+    "_": {
+      "item": "minestuck:breath_aspect_slab"
+    }
+  },
+  "pattern": [
+    "___",
+    "# #",
+    "___"
+  ],
+  "result": {
+    "count": 1,
+    "id": "crockercorpdelight:breath_cabinet"
+  }
+}

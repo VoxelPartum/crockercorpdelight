@@ -1,0 +1,11 @@
+{
+  "type": "minestuck:combination",
+  "input1": {
+    "item": "minecraft:bone"
+  },
+  "input2": {
+    "tag": "minecraft:trim_templates"
+  },
+  "mode": "and",
+  "output": "crockercorpdelight:dog_mould"
+}

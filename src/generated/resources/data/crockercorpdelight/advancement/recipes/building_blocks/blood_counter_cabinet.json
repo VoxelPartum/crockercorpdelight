@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "DeferredHolder{ResourceKey[minecraft:item / crockercorpdelight:blood_cabinet]}": {
+      "conditions": {
+        "items": [
+          {
+            "items": "crockercorpdelight:blood_cabinet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crockercorpdelight:blood_counter_cabinet"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "DeferredHolder{ResourceKey[minecraft:item / crockercorpdelight:blood_cabinet]}"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crockercorpdelight:blood_counter_cabinet"
+    ]
+  }
+}

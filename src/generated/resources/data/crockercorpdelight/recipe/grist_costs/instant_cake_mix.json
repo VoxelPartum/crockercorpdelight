@@ -1,0 +1,11 @@
+{
+  "type": "minestuck:grist_cost",
+  "grist_cost": {
+    "minestuck:amber": 80,
+    "minestuck:iodine": 50,
+    "minestuck:tar": 10
+  },
+  "ingredient": {
+    "item": "crockercorpdelight:instant_cake_mix"
+  }
+}

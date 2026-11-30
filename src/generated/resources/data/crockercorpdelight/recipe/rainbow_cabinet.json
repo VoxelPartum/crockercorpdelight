@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minestuck:rainbow_trapdoor"
+    },
+    "_": {
+      "item": "minestuck:rainbow_planks_slab"
+    }
+  },
+  "pattern": [
+    "___",
+    "# #",
+    "___"
+  ],
+  "result": {
+    "count": 1,
+    "id": "crockercorpdelight:rainbow_cabinet"
+  }
+}

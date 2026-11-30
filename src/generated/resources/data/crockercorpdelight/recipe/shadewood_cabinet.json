@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minestuck:shadewood_trapdoor"
+    },
+    "_": {
+      "item": "minestuck:shadewood_slab"
+    }
+  },
+  "pattern": [
+    "___",
+    "# #",
+    "___"
+  ],
+  "result": {
+    "count": 1,
+    "id": "crockercorpdelight:shadewood_cabinet"
+  }
+}

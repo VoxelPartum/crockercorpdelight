@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "crockercorpdelight:frost_counter_cabinet"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "crockercorpdelight:frost_cabinet"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minestuck:treated_trapdoor"
+    },
+    "_": {
+      "item": "minestuck:treated_planks_slab"
+    }
+  },
+  "pattern": [
+    "___",
+    "# #",
+    "___"
+  ],
+  "result": {
+    "count": 1,
+    "id": "crockercorpdelight:treated_cabinet"
+  }
+}

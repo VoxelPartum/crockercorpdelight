@@ -1,0 +1,74 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "crockercorpdelight:item/chess_piece_0"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "shape": 0.09
+      },
+      "model": "crockercorpdelight:item/chess_piece_1"
+    },
+    {
+      "predicate": {
+        "shape": 0.18
+      },
+      "model": "crockercorpdelight:item/chess_piece_2"
+    },
+    {
+      "predicate": {
+        "shape": 0.27
+      },
+      "model": "crockercorpdelight:item/chess_piece_3"
+    },
+    {
+      "predicate": {
+        "shape": 0.36
+      },
+      "model": "crockercorpdelight:item/chess_piece_4"
+    },
+    {
+      "predicate": {
+        "shape": 0.45
+      },
+      "model": "crockercorpdelight:item/chess_piece_5"
+    },
+    {
+      "predicate": {
+        "shape": 0.54
+      },
+      "model": "crockercorpdelight:item/chess_piece_6"
+    },
+    {
+      "predicate": {
+        "shape": 0.63
+      },
+      "model": "crockercorpdelight:item/chess_piece_7"
+    },
+    {
+      "predicate": {
+        "shape": 0.72
+      },
+      "model": "crockercorpdelight:item/chess_piece_8"
+    },
+    {
+      "predicate": {
+        "shape": 0.81
+      },
+      "model": "crockercorpdelight:item/chess_piece_9"
+    },
+    {
+      "predicate": {
+        "shape": 0.9
+      },
+      "model": "crockercorpdelight:item/chess_piece_10"
+    },
+    {
+      "predicate": {
+        "shape": 1
+      },
+      "model": "crockercorpdelight:item/chess_piece_11"
+    }
+  ]
+}

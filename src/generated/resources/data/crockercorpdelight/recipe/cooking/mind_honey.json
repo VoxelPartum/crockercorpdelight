@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:glass_bottle"
+  },
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "minestuck:battery"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "minestuck:raw_uranium"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "crockercorpdelight:mind_honey"
+  }
+}

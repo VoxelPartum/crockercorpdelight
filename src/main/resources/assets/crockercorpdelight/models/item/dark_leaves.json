@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "crockercorpdelight:block/dark_leaves_0"
+  }
+}

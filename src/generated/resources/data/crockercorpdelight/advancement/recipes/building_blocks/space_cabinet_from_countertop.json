@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "crockercorpdelight:space_counter_cabinet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "crockercorpdelight:space_counter_cabinet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crockercorpdelight:space_cabinet_from_countertop"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "crockercorpdelight:space_counter_cabinet"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crockercorpdelight:space_cabinet_from_countertop"
+    ]
+  }
+}

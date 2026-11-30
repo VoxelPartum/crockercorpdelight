@@ -1,0 +1,11 @@
+{
+  "type": "minestuck:grist_cost",
+  "grist_cost": {
+    "minestuck:amber": 10,
+    "minestuck:iodine": 5,
+    "minestuck:tar": 15
+  },
+  "ingredient": {
+    "item": "crockercorpdelight:scotty_dog"
+  }
+}

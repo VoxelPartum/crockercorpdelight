@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_minestuck:rage_aspect_trapdoor": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minestuck:rage_aspect_trapdoor"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crockercorpdelight:rage_cabinet"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_minestuck:rage_aspect_trapdoor"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crockercorpdelight:rage_cabinet"
+    ]
+  }
+}

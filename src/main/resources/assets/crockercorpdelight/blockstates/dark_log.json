@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "crockercorpdelight:block/dark_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "crockercorpdelight:block/dark_log"
+    },
+    "axis=z": {
+      "model": "crockercorpdelight:block/dark_log",
+      "x": 90
+    }
+  }
+}

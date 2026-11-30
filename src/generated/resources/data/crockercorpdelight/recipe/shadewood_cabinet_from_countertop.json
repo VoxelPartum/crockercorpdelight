@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "crockercorpdelight:shadewood_counter_cabinet"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "crockercorpdelight:shadewood_cabinet"
+  }
+}

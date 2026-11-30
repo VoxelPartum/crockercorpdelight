@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "": [
+      { "model": "crockercorpdelight:block/dark_leaves_0" },
+      { "model": "crockercorpdelight:block/dark_leaves_1" },
+      { "model": "crockercorpdelight:block/dark_leaves_2" },
+      { "model": "crockercorpdelight:block/dark_leaves_3" },
+      { "model": "crockercorpdelight:block/dark_leaves_4" }
+    ]
+  }
+}

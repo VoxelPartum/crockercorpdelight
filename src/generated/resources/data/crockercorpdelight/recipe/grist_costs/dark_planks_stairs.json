@@ -1,0 +1,9 @@
+{
+  "type": "minestuck:grist_cost",
+  "grist_cost": {
+    "minestuck:build": 3
+  },
+  "ingredient": {
+    "item": "crockercorpdelight:dark_planks_stairs"
+  }
+}

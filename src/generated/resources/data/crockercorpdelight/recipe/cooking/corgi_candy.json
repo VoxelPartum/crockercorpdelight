@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "crockercorpdelight:dog_mould"
+  },
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "minestuck:iodine_licorice"
+    },
+    {
+      "item": "minestuck:iodine_licorice"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "crockercorpdelight:corgi_candy"
+  }
+}

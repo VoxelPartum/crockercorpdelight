@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "crockercorpdelight:block/rainbow_cabinet_front_open",
+    "side": "crockercorpdelight:block/rainbow_cabinet_side",
+    "top": "crockercorpdelight:block/rainbow_cabinet_top"
+  }
+}

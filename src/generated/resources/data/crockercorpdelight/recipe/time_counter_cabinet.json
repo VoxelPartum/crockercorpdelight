@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "crockercorpdelight:time_cabinet"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "crockercorpdelight:time_counter_cabinet"
+  }
+}

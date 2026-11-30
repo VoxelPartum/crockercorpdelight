@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_minestuck:carved_trapdoor": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minestuck:carved_trapdoor"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crockercorpdelight:carved_cabinet"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_minestuck:carved_trapdoor"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crockercorpdelight:carved_cabinet"
+    ]
+  }
+}
